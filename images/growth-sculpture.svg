@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 660" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="90" y1="10" x2="550" y2="660" gradientUnits="userSpaceOnUse"><stop stop-color="#eae4fa"/><stop offset="1" stop-color="#ded5f0"/></linearGradient>
+    <linearGradient id="front" x1="164" y1="302" x2="434" y2="578" gradientUnits="userSpaceOnUse"><stop stop-color="#b8a3e8"/><stop offset=".48" stop-color="#8c70c4"/><stop offset="1" stop-color="#70529f"/></linearGradient>
+    <linearGradient id="side" x1="450" y1="240" x2="355" y2="576" gradientUnits="userSpaceOnUse"><stop stop-color="#69508e"/><stop offset="1" stop-color="#4b356b"/></linearGradient>
+    <linearGradient id="ribbon" x1="169" y1="492" x2="435" y2="251" gradientUnits="userSpaceOnUse"><stop stop-color="#d4c1fa"/><stop offset=".4" stop-color="#c3a6f0"/><stop offset=".75" stop-color="#eadbff"/><stop offset="1" stop-color="#c3a9ee"/></linearGradient>
+    <linearGradient id="ribbonEdge" x1="128" y1="461" x2="379" y2="207" gradientUnits="userSpaceOnUse"><stop stop-color="#9d81cc"/><stop offset="1" stop-color="#8063b1"/></linearGradient>
+    <radialGradient id="orb" cx=".29" cy=".22" r=".9"><stop stop-color="#f6ffbc"/><stop offset=".38" stop-color="#e5f394"/><stop offset=".78" stop-color="#bdcd64"/><stop offset="1" stop-color="#9eae4a"/></radialGradient>
+    <linearGradient id="plane" x1="132" y1="560" x2="452" y2="402" gradientUnits="userSpaceOnUse"><stop stop-color="#b7a5d0"/><stop offset="1" stop-color="#d7cbe7"/></linearGradient>
+    <filter id="floorShadow" x="24" y="370" width="570" height="280" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="19"/></filter>
+    <filter id="ballShadow" x="290" y="190" width="200" height="130" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="7"/></filter>
+    <pattern id="grid" x="0" y="0" width="47" height="47" patternUnits="userSpaceOnUse"><path d="M47 0H0V47" stroke="#807095" stroke-opacity=".08"/></pattern>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h600v660H0z"/>
+  <path fill="url(#grid)" d="M0 0h600v660H0z"/>
+  <circle cx="366" cy="296" r="198" stroke="#a695be" stroke-opacity=".28"/>
+  <circle cx="366" cy="296" r="163" stroke="#a695be" stroke-opacity=".2"/>
+  <path d="M63 547h467M504 97v465" stroke="#a695be" stroke-opacity=".25" stroke-dasharray="3 7"/>
+  <path d="m91 105 5 5-5 5-5-5 5-5ZM522 476l5 5-5 5-5-5 5-5Z" fill="#9880b6" fill-opacity=".6"/>
+  <ellipse cx="326" cy="535" rx="216" ry="36" transform="rotate(-12 326 535)" fill="#63507d" opacity=".22" filter="url(#floorShadow)"/>
+  <path d="m133 491 256-133 111 65-255 136-112-68Z" fill="url(#plane)"/>
+  <path d="m245 559 255-136v10L245 570v-11Z" fill="#b5a0cf"/>
+  <path d="m133 491 112 68v11l-112-69v-10Z" fill="#c4b4db"/>
+  <path d="m163 452 74-41 51 30 4-83 70-37 4-81 73-41 1 244-201 107-76-45v-53Z" fill="url(#side)"/>
+  <path d="m128 432 74-40 51 30 4-83 70-37 4-81 73-41 35 19-73 41-4 81-70 37-4 83-51-30-74 41-35-20Z" fill="url(#ribbon)"/>
+  <path d="m128 432 74-40 51 30 4-83 70-37 4-81 73-41 1 244-201 107-76-45v-54Z" fill="url(#front)"/>
+  <path d="m128 432 74-40 51 30 4-83 70-37 4-81 73-41v31l-47 26-4 81-70 38-4 87-76-43-75 41v-29Z" fill="url(#ribbonEdge)"/>
+  <path d="m128 432 74-40 51 30 4-83 70-37 4-81 73-41 35 19-73 41-4 81-70 37-4 83-51-30-74 41-35-20Z" fill="url(#ribbon)"/>
+  <path d="m164 452 73-40 51 29 4-83 70-37 4-81 73-41" stroke="#eee1ff" stroke-opacity=".65"/>
+  <path d="m128 432 74-40 51 30 4-83 70-37 4-81 73-41" stroke="#dac4f3" stroke-opacity=".6"/>
+  <ellipse cx="389" cy="220" rx="43" ry="14" transform="rotate(-23 389 220)" fill="#49375c" opacity=".4" filter="url(#ballShadow)"/>
+  <circle cx="387" cy="170" r="51" fill="url(#orb)"/>
+  <circle cx="361" cy="150" r="9" fill="#ffffe5" opacity=".15"/>
+  <path d="M64 301h10m-5-5v10M473 108h8m-4-4v8" stroke="#87719f" stroke-width="1.3"/>
+</svg>
