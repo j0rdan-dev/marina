@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Marina Marketing is coming soon. A new home for thoughtful, growth-focused marketing.">
+  <meta name="theme-color" content="#183c38">
+  <title>Marina Marketing — Coming Soon</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --forest: #183c38;
+      --forest-light: #214943;
+      --cream: #f3f1e7;
+      --lime: #d7ed8a;
+      --muted: #b7c8bd;
+    }
+
+    * { box-sizing: border-box; }
+    html { min-height: 100%; }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      background: var(--forest);
+      color: var(--cream);
+      font-family: "DM Sans", "Avenir Next", Avenir, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    .page {
+      position: relative;
+      display: flex;
+      min-height: 100vh;
+      flex-direction: column;
+      overflow: hidden;
+      isolation: isolate;
+    }
+    .page::before, .page::after {
+      position: absolute;
+      z-index: -1;
+      border: 1px solid rgba(243, 241, 231, .12);
+      border-radius: 50%;
+      content: "";
+      pointer-events: none;
+    }
+    .page::before { width: 720px; height: 720px; top: -340px; right: -210px; }
+    .page::after { width: 520px; height: 520px; top: -240px; right: -110px; }
+    .wrap { width: min(1120px, calc(100% - 64px)); margin-inline: auto; }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-block: 28px;
+      border-bottom: 1px solid rgba(243, 241, 231, .16);
+    }
+    .wordmark {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: .13em;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+    .wordmark span { color: var(--lime); }
+    .header-note {
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    main {
+      display: grid;
+      flex: 1;
+      grid-template-columns: 1.15fr .85fr;
+      align-items: center;
+      gap: 64px;
+      padding-block: 80px;
+    }
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      margin: 0 0 27px;
+      color: var(--lime);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before { width: 25px; height: 1px; background: currentColor; content: ""; }
+    h1 {
+      max-width: 700px;
+      margin: 0;
+      font-size: clamp(54px, 8vw, 100px);
+      font-weight: 500;
+      letter-spacing: -.075em;
+      line-height: .99;
+    }
+    h1 em {
+      color: var(--lime);
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+    }
+    .intro {
+      max-width: 490px;
+      margin: 25px 0 0;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.75;
+    }
+    .connect {
+      display: inline-flex;
+      min-height: 52px;
+      align-items: center;
+      gap: 15px;
+      margin-top: 31px;
+      padding: 0 19px;
+      background: var(--lime);
+      color: var(--forest);
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background .2s ease, transform .2s ease;
+    }
+    .connect:hover, .connect:focus-visible {
+      transform: translateY(-2px);
+      background: #e4f4aa;
+    }
+    .connect span { font-size: 18px; line-height: 1; }
+    .visual {
+      position: relative;
+      display: grid;
+      min-height: 390px;
+      place-items: center;
+      overflow: hidden;
+      border: 1px solid rgba(243, 241, 231, .2);
+      background: var(--forest-light);
+    }
+    .visual::before, .visual::after {
+      position: absolute;
+      width: 270px;
+      height: 270px;
+      border: 1px solid rgba(215, 237, 138, .34);
+      border-radius: 50%;
+      content: "";
+    }
+    .visual::after { width: 190px; height: 190px; }
+    .visual-mark {
+      position: relative;
+      z-index: 1;
+      color: var(--lime);
+      font: 400 74px/1 Georgia, "Times New Roman", serif;
+      letter-spacing: -.08em;
+    }
+    .visual-label {
+      position: absolute;
+      right: 22px;
+      bottom: 20px;
+      left: 22px;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding-block: 21px;
+      border-top: 1px solid rgba(243, 241, 231, .16);
+      color: var(--muted);
+      font-size: 11px;
+    }
+    footer a { text-decoration-color: rgba(215, 237, 138, .55); text-underline-offset: 3px; }
+    @media (max-width: 720px) {
+      .wrap { width: min(100% - 40px, 520px); }
+      header { padding-block: 21px; }
+      .header-note { font-size: 9px; }
+      main { grid-template-columns: 1fr; gap: 43px; padding-block: 68px; }
+      h1 { font-size: clamp(52px, 13vw, 78px); }
+      .intro { font-size: 15px; }
+      .visual { min-height: 270px; }
+      .visual::before { width: 230px; height: 230px; }
+      .visual::after { width: 160px; height: 160px; }
+    }
+    @media (max-width: 420px) {
+      .header-note { max-width: 110px; text-align: right; line-height: 1.5; }
+      footer { flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="wrap">
+      <a class="wordmark" href="#" aria-label="Marina Marketing">MARINA <span>MARKETING</span></a>
+      <span class="header-note">B2B technology · FinTech · Growth</span>
+    </header>
+
+    <main class="wrap">
+      <section aria-labelledby="announcement">
+        <p class="eyebrow">A new chapter is in the works</p>
+        <h1 id="announcement">Marina Marketing is <em>coming soon.</em></h1>
+        <p class="intro">A fresh space for thoughtful, growth-focused marketing is on its way. In the meantime, connect with Marina on LinkedIn.</p>
+        <a class="connect" href="https://www.linkedin.com/in/marina-atanasovska/" target="_blank" rel="noopener noreferrer">
+          Connect on LinkedIn <span aria-hidden="true">↗</span>
+        </a>
+      </section>
+
+      <div class="visual" role="img" aria-label="Marina Marketing brand mark">
+        <span class="visual-mark" aria-hidden="true">M.</span>
+        <div class="visual-label"><span>Clear strategy</span><span>Measurable growth</span></div>
+      </div>
+    </main>
+
+    <footer class="wrap">
+      <span>© Marina Marketing</span>
+      <span>Skopje, Macedonia</span>
+    </footer>
+  </div>
+</body>
+</html>
